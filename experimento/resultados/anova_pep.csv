@@ -1,0 +1,15 @@
+﻿operacion,efecto,gl,gl_error,suma_cuadrados,F,p,eta2_parcial
+read,authn,2,153,7.1642,237.586,1.191e-47,0.756
+read,authz,1,153,0.0303,2.011,1.582e-1,0.013
+read,authn x authz,2,153,0.0407,1.350,2.622e-1,0.017
+read,pep,2,153,84.3585,2797.563,3.351e-121,0.973
+read,authn x pep,4,153,0.1161,1.926,1.089e-1,0.048
+read,authz x pep,2,153,0.0705,2.339,9.987e-2,0.030
+read,authn x authz x pep,4,153,0.1800,2.984,2.086e-2,0.072
+write,authn,2,153,21.4148,579.524,4.034e-72,0.883
+write,authz,1,153,0.0173,0.938,3.344e-1,0.006
+write,authn x authz,2,153,0.0175,0.474,6.234e-1,0.006
+write,pep,2,153,122.8326,3324.081,8.636e-127,0.978
+write,authn x pep,4,153,1.3119,17.751,5.454e-12,0.317
+write,authz x pep,2,153,0.0038,0.104,9.013e-1,0.001
+write,authn x authz x pep,4,153,0.0274,0.370,8.294e-1,0.010

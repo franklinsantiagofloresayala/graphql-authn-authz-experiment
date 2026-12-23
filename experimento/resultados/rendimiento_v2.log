@@ -1,0 +1,156 @@
+[11:22:14 a. m.] B1 #1 T6 read     vus=10 rps=1534.133 med=6.298 p95=7.990 checks=1.000
+[11:22:32 a. m.] B1 #2 T6 validate vus=10 rps=4612.800 med=2.054 p95=2.958 checks=1.000
+[11:22:50 a. m.] B1 #3 T6 read     vus= 1 rps=474.733 med=1.975 p95=3.217 checks=1.000
+[11:23:08 a. m.] B1 #4 T6 read     vus=50 rps=1412.400 med=34.447 p95=44.140 checks=1.000
+[11:23:26 a. m.] B1 #5 T6 write    vus=10 rps=1669.267 med=5.749 p95=7.814 checks=1.000
+[11:23:45 a. m.] B1 #6 T5 read     vus=10 rps=1410.267 med=6.729 p95=9.032 checks=1.000
+[11:24:03 a. m.] B1 #7 T5 validate vus=10 rps=4670.667 med=2.042 p95=2.798 checks=1.000
+[11:24:21 a. m.] B1 #8 T5 read     vus= 1 rps=488.200 med=1.927 p95=2.690 checks=1.000
+[11:24:39 a. m.] B1 #9 T5 write    vus=10 rps=1750.600 med=5.506 p95=7.196 checks=1.000
+[11:24:57 a. m.] B1 #10 T5 read     vus=50 rps=1502.467 med=32.544 p95=40.217 checks=1.000
+[11:25:15 a. m.] B1 #11 T3 read     vus=10 rps=1583.200 med=6.086 p95=7.836 checks=1.000
+[11:25:34 a. m.] B1 #12 T3 validate vus=10 rps=10053.000 med=1.030 p95=1.413 checks=1.000
+[11:25:52 a. m.] B1 #13 T3 read     vus= 1 rps=622.133 med=1.511 p95=2.130 checks=1.000
+[11:26:10 a. m.] B1 #14 T3 read     vus=50 rps=1479.667 med=33.184 p95=40.095 checks=1.000
+[11:26:28 a. m.] B1 #15 T3 write    vus=10 rps=1888.000 med=5.104 p95=6.706 checks=1.000
+[11:26:46 a. m.] B1 #16 T1 read     vus=10 rps=1449.533 med=6.465 p95=9.109 checks=1.000
+[11:27:04 a. m.] B1 #17 T1 write    vus=10 rps=1829.400 med=5.272 p95=6.919 checks=1.000
+[11:27:23 a. m.] B1 #18 T1 validate vus=10 rps=2042.733 med=4.557 p95=7.783 checks=1.000
+[11:27:41 a. m.] B1 #19 T1 read     vus=50 rps=651.800 med=75.836 p95=96.662 checks=1.000
+[11:27:59 a. m.] B1 #20 T1 read     vus= 1 rps=441.533 med=1.931 p95=4.060 checks=1.000
+[11:28:17 a. m.] B1 #21 T2 write    vus=10 rps=646.733 med=14.921 p95=26.224 checks=1.000
+[11:28:35 a. m.] B1 #22 T2 validate vus=10 rps=1897.067 med=4.904 p95=8.443 checks=1.000
+[11:28:54 a. m.] B1 #23 T2 read     vus=50 rps=653.933 med=75.928 p95=94.706 checks=1.000
+[11:29:12 a. m.] B1 #24 T2 read     vus= 1 rps=465.133 med=1.896 p95=3.357 checks=1.000
+[11:29:30 a. m.] B1 #25 T2 read     vus=10 rps=613.600 med=16.282 p95=20.551 checks=1.000
+[11:29:48 a. m.] B1 #26 T4 read     vus=50 rps=653.000 med=76.389 p95=93.159 checks=1.000
+[11:30:06 a. m.] B1 #27 T4 write    vus=10 rps=834.333 med=12.156 p95=17.939 checks=1.000
+[11:30:24 a. m.] B1 #28 T4 validate vus=10 rps=3588.267 med=2.546 p95=4.038 checks=1.000
+[11:30:42 a. m.] B1 #29 T4 read     vus=10 rps=664.533 med=14.722 p95=18.701 checks=1.000
+[11:31:00 a. m.] B1 #30 T4 read     vus= 1 rps=545.200 med=1.594 p95=3.108 checks=1.000
+Bloque 1 terminado.
+[11:31:19 a. m.] B2 #31 T5 read     vus=50 rps=623.000 med=79.490 p95=101.310 checks=1.000
+[11:31:37 a. m.] B2 #32 T5 validate vus=10 rps=1904.067 med=4.933 p95=8.150 checks=1.000
+[11:31:55 a. m.] B2 #33 T5 read     vus= 1 rps=403.000 med=1.978 p95=4.519 checks=1.000
+[11:32:13 a. m.] B2 #34 T5 write    vus=10 rps=719.000 med=13.543 p95=19.332 checks=1.000
+[11:32:31 a. m.] B2 #35 T5 read     vus=10 rps=628.400 med=15.992 p95=19.885 checks=1.000
+[11:32:49 a. m.] B2 #36 T6 write    vus=10 rps=680.933 med=14.172 p95=21.049 checks=1.000
+[11:33:08 a. m.] B2 #37 T6 read     vus=50 rps=658.733 med=75.358 p95=92.773 checks=1.000
+[11:33:26 a. m.] B2 #38 T6 read     vus= 1 rps=433.133 med=1.969 p95=4.070 checks=1.000
+[11:33:44 a. m.] B2 #39 T6 validate vus=10 rps=1951.067 med=4.785 p95=8.175 checks=1.000
+[11:34:02 a. m.] B2 #40 T6 read     vus=10 rps=629.267 med=16.002 p95=20.424 checks=1.000
+[11:34:20 a. m.] B2 #41 T2 write    vus=10 rps=679.267 med=14.054 p95=21.149 checks=1.000
+[11:34:39 a. m.] B2 #42 T2 validate vus=10 rps=1883.333 med=4.923 p95=8.598 checks=1.000
+[11:34:57 a. m.] B2 #43 T2 read     vus=10 rps=619.333 med=16.127 p95=20.655 checks=1.000
+[11:35:15 a. m.] B2 #44 T2 read     vus=50 rps=672.400 med=74.136 p95=92.019 checks=1.000
+[11:35:33 a. m.] B2 #45 T2 read     vus= 1 rps=457.133 med=1.921 p95=3.556 checks=1.000
+[11:35:51 a. m.] B2 #46 T3 read     vus=50 rps=661.333 med=75.419 p95=92.739 checks=1.000
+[11:36:09 a. m.] B2 #47 T3 write    vus=10 rps=894.200 med=11.643 p95=17.971 checks=1.000
+[11:36:27 a. m.] B2 #48 T3 read     vus= 1 rps=551.200 med=1.591 p95=3.082 checks=1.000
+[11:36:45 a. m.] B2 #49 T3 read     vus=10 rps=670.267 med=14.791 p95=18.750 checks=1.000
+[11:37:04 a. m.] B2 #50 T3 validate vus=10 rps=3534.667 med=2.584 p95=4.097 checks=1.000
+[11:37:22 a. m.] B2 #51 T1 read     vus= 1 rps=465.467 med=1.917 p95=3.302 checks=1.000
+[11:37:40 a. m.] B2 #52 T1 read     vus=10 rps=648.133 med=16.034 p95=21.137 checks=1.000
+[11:37:58 a. m.] B2 #53 T1 write    vus=10 rps=1827.200 med=5.296 p95=6.814 checks=1.000
+[11:38:16 a. m.] B2 #54 T1 read     vus=50 rps=1138.600 med=36.267 p95=81.471 checks=1.000
+[11:38:34 a. m.] B2 #55 T1 validate vus=10 rps=1992.600 med=4.621 p95=8.958 checks=1.000
+[11:38:52 a. m.] B2 #56 T4 write    vus=10 rps=767.467 med=13.029 p95=21.637 checks=1.000
+[11:39:11 a. m.] B2 #57 T4 read     vus= 1 rps=495.933 med=1.582 p95=3.664 checks=1.000
+[11:39:29 a. m.] B2 #58 T4 read     vus=10 rps=669.800 med=14.647 p95=18.581 checks=1.000
+[11:39:47 a. m.] B2 #59 T4 read     vus=50 rps=650.400 med=76.038 p95=92.938 checks=1.000
+[11:40:05 a. m.] B2 #60 T4 validate vus=10 rps=3700.133 med=2.522 p95=4.084 checks=1.000
+Bloque 2 terminado.
+[11:40:23 a. m.] B3 #61 T4 validate vus=10 rps=3600.733 med=2.548 p95=4.109 checks=1.000
+[11:40:41 a. m.] B3 #62 T4 write    vus=10 rps=798.600 med=12.787 p95=18.046 checks=1.000
+[11:41:00 a. m.] B3 #63 T4 read     vus=10 rps=667.867 med=14.750 p95=18.680 checks=1.000
+[11:41:18 a. m.] B3 #64 T4 read     vus=50 rps=651.133 med=76.233 p95=93.139 checks=1.000
+[11:41:36 a. m.] B3 #65 T4 read     vus= 1 rps=538.200 med=1.592 p95=3.068 checks=1.000
+[11:41:54 a. m.] B3 #66 T6 read     vus=10 rps=577.867 med=17.203 p95=22.108 checks=1.000
+[11:42:12 a. m.] B3 #67 T6 read     vus=50 rps=651.267 med=76.223 p95=93.727 checks=1.000
+[11:42:30 a. m.] B3 #68 T6 read     vus= 1 rps=450.467 med=1.941 p95=3.743 checks=1.000
+[11:42:48 a. m.] B3 #69 T6 write    vus=10 rps=679.133 med=14.670 p95=22.550 checks=1.000
+[11:43:07 a. m.] B3 #70 T6 validate vus=10 rps=1878.200 med=5.032 p95=8.378 checks=1.000
+[11:43:25 a. m.] B3 #71 T1 read     vus=10 rps=716.600 med=14.760 p95=21.243 checks=1.000
+[11:43:43 a. m.] B3 #72 T1 validate vus=10 rps=2781.133 med=3.708 p95=5.832 checks=1.000
+[11:44:01 a. m.] B3 #73 T1 read     vus=50 rps=716.400 med=68.600 p95=86.983 checks=1.000
+[11:44:19 a. m.] B3 #74 T1 write    vus=10 rps=770.267 med=12.384 p95=17.537 checks=1.000
+[11:44:38 a. m.] B3 #75 T1 read     vus= 1 rps=256.667 med=3.556 p95=5.672 checks=1.000
+[11:44:56 a. m.] B3 #76 T2 validate vus=10 rps=1903.000 med=4.960 p95=7.555 checks=1.000
+[11:45:14 a. m.] B3 #77 T2 read     vus=10 rps=604.000 med=16.409 p95=21.496 checks=1.000
+[11:45:32 a. m.] B3 #78 T2 write    vus=10 rps=700.067 med=13.934 p95=19.653 checks=1.000
+[11:45:50 a. m.] B3 #79 T2 read     vus= 1 rps=446.267 med=1.942 p95=4.073 checks=1.000
+[11:46:08 a. m.] B3 #80 T2 read     vus=50 rps=646.533 med=76.769 p95=93.577 checks=1.000
+[11:46:26 a. m.] B3 #81 T5 read     vus= 1 rps=402.467 med=2.010 p95=4.594 checks=1.000
+[11:46:44 a. m.] B3 #82 T5 read     vus=50 rps=665.267 med=74.650 p95=93.384 checks=1.000
+[11:47:02 a. m.] B3 #83 T5 write    vus=10 rps=698.467 med=13.901 p95=19.844 checks=1.000
+[11:47:21 a. m.] B3 #84 T5 read     vus=10 rps=633.067 med=15.880 p95=19.868 checks=1.000
+[11:47:39 a. m.] B3 #85 T5 validate vus=10 rps=2007.267 med=4.417 p95=8.559 checks=1.000
+[11:47:57 a. m.] B3 #86 T3 write    vus=10 rps=836.200 med=11.683 p95=19.893 checks=1.000
+[11:48:16 a. m.] B3 #87 T3 read     vus= 1 rps=505.133 med=1.606 p95=3.620 checks=1.000
+[11:48:34 a. m.] B3 #88 T3 validate vus=10 rps=3518.200 med=2.601 p95=4.151 checks=1.000
+[11:48:52 a. m.] B3 #89 T3 read     vus=10 rps=663.867 med=14.870 p95=20.454 checks=1.000
+[11:49:10 a. m.] B3 #90 T3 read     vus=50 rps=635.200 med=77.585 p95=93.609 checks=1.000
+Bloque 3 terminado.
+[11:49:28 a. m.] B4 #91 T2 read     vus= 1 rps=446.467 med=1.986 p95=3.568 checks=1.000
+[11:49:46 a. m.] B4 #92 T2 validate vus=10 rps=1869.133 med=5.003 p95=8.584 checks=1.000
+[11:50:04 a. m.] B4 #93 T2 read     vus=10 rps=618.333 med=16.112 p95=20.685 checks=1.000
+[11:50:22 a. m.] B4 #94 T2 read     vus=50 rps=669.800 med=74.018 p95=91.721 checks=1.000
+[11:50:40 a. m.] B4 #95 T2 write    vus=10 rps=706.733 med=13.814 p95=19.281 checks=1.000
+[11:50:59 a. m.] B4 #96 T5 write    vus=10 rps=687.600 med=13.940 p95=20.477 checks=1.000
+[11:51:17 a. m.] B4 #97 T5 read     vus=50 rps=663.333 med=74.855 p95=92.919 checks=1.000
+[11:51:35 a. m.] B4 #98 T5 validate vus=10 rps=1988.200 med=4.430 p95=8.401 checks=1.000
+[11:51:53 a. m.] B4 #99 T5 read     vus= 1 rps=457.200 med=1.936 p95=3.512 checks=1.000
+[11:52:11 a. m.] B4 #100 T5 read     vus=10 rps=627.067 med=15.980 p95=20.065 checks=1.000
+[11:52:29 a. m.] B4 #101 T3 read     vus=50 rps=974.933 med=36.429 p95=86.892 checks=1.000
+[11:52:47 a. m.] B4 #102 T3 read     vus= 1 rps=527.333 med=1.602 p95=3.478 checks=1.000
+[11:53:06 a. m.] B4 #103 T3 validate vus=10 rps=3580.067 med=2.584 p95=4.184 checks=1.000
+[11:53:24 a. m.] B4 #104 T3 write    vus=10 rps=846.067 med=12.159 p95=18.650 checks=1.000
+[11:53:42 a. m.] B4 #105 T3 read     vus=10 rps=677.733 med=14.647 p95=19.634 checks=1.000
+[11:54:00 a. m.] B4 #106 T1 read     vus=10 rps=578.667 med=16.834 p95=22.407 checks=1.000
+[11:54:18 a. m.] B4 #107 T1 read     vus= 1 rps=449.400 med=1.929 p95=3.602 checks=1.000
+[11:54:36 a. m.] B4 #108 T1 write    vus=10 rps=680.267 med=14.538 p95=19.532 checks=1.000
+[11:54:55 a. m.] B4 #109 T1 validate vus=10 rps=1973.133 med=4.682 p95=8.139 checks=1.000
+[11:55:13 a. m.] B4 #110 T1 read     vus=50 rps=679.267 med=72.747 p95=91.018 checks=1.000
+[11:55:31 a. m.] B4 #111 T4 read     vus=50 rps=651.000 med=76.430 p95=92.200 checks=1.000
+[11:55:49 a. m.] B4 #112 T4 read     vus= 1 rps=546.800 med=1.593 p95=3.137 checks=1.000
+[11:56:07 a. m.] B4 #113 T4 write    vus=10 rps=799.733 med=12.732 p95=18.718 checks=1.000
+[11:56:25 a. m.] B4 #114 T4 read     vus=10 rps=676.400 med=14.615 p95=18.427 checks=1.000
+[11:56:43 a. m.] B4 #115 T4 validate vus=10 rps=3684.600 med=2.524 p95=4.158 checks=1.000
+[11:57:02 a. m.] B4 #116 T6 validate vus=10 rps=1921.067 med=4.876 p95=8.197 checks=1.000
+[11:57:20 a. m.] B4 #117 T6 read     vus=10 rps=591.533 med=16.900 p95=21.397 checks=1.000
+[11:57:38 a. m.] B4 #118 T6 read     vus= 1 rps=429.800 med=1.977 p95=4.449 checks=1.000
+[11:57:56 a. m.] B4 #119 T6 read     vus=50 rps=680.000 med=72.990 p95=89.944 checks=1.000
+[11:58:14 a. m.] B4 #120 T6 write    vus=10 rps=698.600 med=14.121 p95=19.504 checks=1.000
+Bloque 4 terminado.
+[11:58:32 a. m.] B5 #121 T4 read     vus= 1 rps=529.133 med=1.585 p95=3.508 checks=1.000
+[11:58:50 a. m.] B5 #122 T4 write    vus=10 rps=840.933 med=12.397 p95=17.856 checks=1.000
+[11:59:09 a. m.] B5 #123 T4 read     vus=50 rps=639.333 med=77.601 p95=92.530 checks=1.000
+[11:59:27 a. m.] B5 #124 T4 validate vus=10 rps=3670.667 med=2.534 p95=4.161 checks=1.000
+[11:59:45 a. m.] B5 #125 T4 read     vus=10 rps=672.333 med=14.570 p95=18.590 checks=1.000
+[12:00:03 p. m.] B5 #126 T5 validate vus=10 rps=1924.400 med=4.839 p95=8.317 checks=1.000
+[12:00:21 p. m.] B5 #127 T5 read     vus=50 rps=621.267 med=80.007 p95=98.775 checks=1.000
+[12:00:39 p. m.] B5 #128 T5 write    vus=10 rps=692.933 med=14.172 p95=19.814 checks=1.000
+[12:00:58 p. m.] B5 #129 T5 read     vus= 1 rps=453.933 med=1.935 p95=3.518 checks=1.000
+[12:01:16 p. m.] B5 #130 T5 read     vus=10 rps=615.600 med=16.264 p95=20.524 checks=1.000
+[12:01:34 p. m.] B5 #131 T2 read     vus=10 rps=597.600 med=16.397 p95=22.159 checks=1.000
+[12:01:52 p. m.] B5 #132 T2 write    vus=10 rps=658.333 med=14.829 p95=21.388 checks=1.000
+[12:02:10 p. m.] B5 #133 T2 read     vus= 1 rps=409.733 med=1.980 p95=4.600 checks=1.000
+[12:02:28 p. m.] B5 #134 T2 validate vus=10 rps=1922.667 med=4.817 p95=8.420 checks=1.000
+[12:02:46 p. m.] B5 #135 T2 read     vus=50 rps=656.667 med=75.454 p95=94.094 checks=1.000
+[12:03:04 p. m.] B5 #136 T1 validate vus=10 rps=2073.400 med=4.493 p95=7.679 checks=1.000
+[12:03:22 p. m.] B5 #137 T1 write    vus=10 rps=659.333 med=15.014 p95=20.843 checks=1.000
+[12:03:41 p. m.] B5 #138 T1 read     vus= 1 rps=454.733 med=1.931 p95=3.571 checks=1.000
+[12:03:59 p. m.] B5 #139 T1 read     vus=50 rps=664.533 med=74.450 p95=91.937 checks=1.000
+[12:04:17 p. m.] B5 #140 T1 read     vus=10 rps=614.133 med=16.333 p95=20.170 checks=1.000
+[12:04:35 p. m.] B5 #141 T3 read     vus=50 rps=659.067 med=75.763 p95=91.325 checks=1.000
+[12:04:53 p. m.] B5 #142 T3 read     vus=10 rps=666.333 med=14.758 p95=18.562 checks=1.000
+[12:05:11 p. m.] B5 #143 T3 validate vus=10 rps=3644.133 med=2.554 p95=4.196 checks=1.000
+[12:05:29 p. m.] B5 #144 T3 read     vus= 1 rps=564.400 med=1.595 p95=2.602 checks=1.000
+[12:05:47 p. m.] B5 #145 T3 write    vus=10 rps=959.000 med=10.654 p95=16.552 checks=1.000
+[12:06:06 p. m.] B5 #146 T6 write    vus=10 rps=662.467 med=14.545 p95=20.869 checks=1.000
+[12:06:24 p. m.] B5 #147 T6 read     vus= 1 rps=452.600 med=1.972 p95=3.421 checks=1.000
+[12:06:42 p. m.] B5 #148 T6 validate vus=10 rps=1895.200 med=5.000 p95=8.170 checks=1.000
+[12:07:00 p. m.] B5 #149 T6 read     vus=50 rps=659.200 med=75.305 p95=92.574 checks=1.000
+[12:07:18 p. m.] B5 #150 T6 read     vus=10 rps=614.800 med=16.293 p95=20.325 checks=1.000
+Bloque 5 terminado.
+Listo -> C:\Users\USUARIO\Documents\SANTIAGO\articulo_graphQL\Laboratorio\experimento\resultados\rendimiento_v2.csv

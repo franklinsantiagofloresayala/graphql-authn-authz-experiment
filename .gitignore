@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+*.log.tmp
+# Conjunto de datos de Olist: se descarga de Kaggle (ver README)
+dataset/Brazilian E-Commerce Public Dataset by Olist/
+# Tablas LaTeX generadas por los guiones de análisis
+articulo/
+articulo_ieee/
+# Bitácoras de servicios generadas por los orquestadores
+experimento/resultados/svc_*.log

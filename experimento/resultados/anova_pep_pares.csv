@@ -1,0 +1,7 @@
+﻿operacion,contraste,media_1_ms,media_2_ms,aumento_pct,gl,gl_error,F,p,eta2_parcial
+read,middleware vs resolutor,6.172,7.556,22.4,1,99,3352.720,3.634e-78,0.971
+read,middleware vs ast,6.172,6.043,-2.1,1,99,33.619,8.020e-8,0.253
+read,resolutor vs ast,7.556,6.043,-20.0,1,99,5025.181,1.161e-86,0.981
+write,middleware vs resolutor,5.192,6.854,32.0,1,99,3940.994,1.501e-81,0.975
+write,middleware vs ast,5.192,5.024,-3.2,1,99,62.989,3.281e-12,0.389
+write,resolutor vs ast,6.854,5.024,-26.7,1,99,4611.476,7.495e-85,0.979

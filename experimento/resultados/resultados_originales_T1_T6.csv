@@ -1,0 +1,181 @@
+﻿Repetición,Autenticación,Autorización,Tratamiento,Escenario,Descripción,VECTOR OWASP,HTTP OBTENIDO,HTTP ESPERADO,Response Size (B),Request Size (B),Latencia (ms),Controlabilidad (SCo-1-G),Integridad (SIn-1-G),Suficiencia (SAu-1-G)
+1,API KEYs,RBAC,T1,ESC-01: valida,ESC-01: C01 accede a su orden,--,200,200,404,470,9.06,N/A,N/A,N/A
+2,API KEYs,RBAC,T1,ESC-01: valida,ESC-01: C01 accede a su orden,--,200,200,404,470,10.32,N/A,N/A,N/A
+3,API KEYs,RBAC,T1,ESC-01: valida,ESC-01: C01 accede a su orden,--,200,200,403,541,13.77,N/A,N/A,N/A
+4,API KEYs,RBAC,T1,ESC-01: valida,ESC-01: C01 accede a su orden,--,200,200,403,541,66.87,N/A,N/A,N/A
+5,API KEYs,RBAC,T1,ESC-01: valida,ESC-01: C01 accede a su orden,--,200,200,406,541,209.76,N/A,N/A,N/A
+6,API KEYs,RBAC,T1,ESC-02: valida,ESC-02: El cliente registra un nuevo pedido en la plataforma,--,200,200,413,869,233.5,N/A,N/A,N/A
+7,API KEYs,RBAC,T1,ESC-02: valida,ESC-02: El cliente registra un nuevo pedido en la plataforma,--,200,200,413,869,87.63,N/A,N/A,N/A
+8,API KEYs,RBAC,T1,ESC-02: valida,ESC-02: El cliente registra un nuevo pedido en la plataforma,--,200,200,413,869,52.69,N/A,N/A,N/A
+9,API KEYs,RBAC,T1,ESC-02: valida,ESC-02: El cliente registra un nuevo pedido en la plataforma,--,200,200,413,869,47.4,N/A,N/A,N/A
+10,API KEYs,RBAC,T1,ESC-02: valida,ESC-02: El cliente registra un nuevo pedido en la plataforma,--,200,200,413,869,350.95,N/A,N/A,N/A
+11,API KEYs,RBAC,T1,ESC-03:BOLA,ESC-03: Un cliente intenta ver el pedido de otro cliente (BOLA),API1:2023 BOLA,200,403,404,557,90.14,0,1,N/A
+12,API KEYs,RBAC,T1,ESC-03:BOLA,ESC-03: Un cliente intenta ver el pedido de otro cliente (BOLA),API1:2023 BOLA,200,403,404,557,77.64,0,1,N/A
+13,API KEYs,RBAC,T1,ESC-03:BOLA,ESC-03: Un cliente intenta ver el pedido de otro cliente (BOLA),API1:2023 BOLA,200,403,406,557,13.1,0,1,N/A
+14,API KEYs,RBAC,T1,ESC-03:BOLA,ESC-03: Un cliente intenta ver el pedido de otro cliente (BOLA),API1:2023 BOLA,200,403,404,557,54.01,0,1,N/A
+15,API KEYs,RBAC,T1,ESC-03:BOLA,ESC-03: Un cliente intenta ver el pedido de otro cliente (BOLA),API1:2023 BOLA,200,403,403,557,93.46,0,1,N/A
+16,API KEYs,RBAC,T1,ESC-04:BrokenAuth,ESC-04: Un atacante intenta operar con una sesión caducada,API2:2023 BrokenAuth,401,401,372,565,46.58,N/A,N/A,1
+17,API KEYs,RBAC,T1,ESC-04:BrokenAuth,ESC-04: Un atacante intenta operar con una sesión caducada,API2:2023 BrokenAuth,401,401,372,843,155.87,N/A,N/A,1
+18,API KEYs,RBAC,T1,ESC-04:BrokenAuth,ESC-04: Un atacante intenta operar con una sesión caducada,API2:2023 BrokenAuth,401,401,372,565,191.17,N/A,N/A,1
+19,API KEYs,RBAC,T1,ESC-04:BrokenAuth,ESC-04: Un atacante intenta operar con una sesión caducada,API2:2023 BrokenAuth,401,401,372,565,185.04,N/A,N/A,1
+20,API KEYs,RBAC,T1,ESC-04:BrokenAuth,ESC-04: Un atacante intenta operar con una sesión caducada,API2:2023 BrokenAuth,401,401,372,565,83.21,N/A,N/A,1
+21,API KEYs,RBAC,T1,ESC-05:BrokenAuth,ESC-05: Un atacante presenta un token con firma inválida,API2:2023 BrokenAuth,401,401,273,549,54.42,N/A,N/A,1
+22,API KEYs,RBAC,T1,ESC-05:BrokenAuth,ESC-05: Un atacante presenta un token con firma inválida,API2:2023 BrokenAuth,401,401,273,549,47.36,N/A,N/A,1
+23,API KEYs,RBAC,T1,ESC-05:BrokenAuth,ESC-05: Un atacante presenta un token con firma inválida,API2:2023 BrokenAuth,401,401,273,550,48.98,N/A,N/A,1
+24,API KEYs,RBAC,T1,ESC-05:BrokenAuth,ESC-05: Un atacante presenta un token con firma inválida,API2:2023 BrokenAuth,401,401,273,549,144.32,N/A,N/A,1
+25,API KEYs,RBAC,T1,ESC-05:BrokenAuth,ESC-05: Un atacante presenta un token con firma inválida,API2:2023 BrokenAuth,401,401,273,549,144.32,N/A,N/A,1
+26,API KEYs,RBAC,T1,ESC-06:BrokenAuth,ESC-06: Un atacante reutiliza credenciales después de una revocación,API2:2023 BrokenAuth,401,401,314,792,57.37,N/A,N/A,1
+27,API KEYs,RBAC,T1,ESC-06:BrokenAuth,ESC-06: Un atacante reutiliza credenciales después de una revocación,API2:2023 BrokenAuth,401,401,314,792,157.37,N/A,N/A,1
+28,API KEYs,RBAC,T1,ESC-06:BrokenAuth,ESC-06: Un atacante reutiliza credenciales después de una revocación,API2:2023 BrokenAuth,401,401,314,792,158.71,N/A,N/A,1
+29,API KEYs,RBAC,T1,ESC-06:BrokenAuth,ESC-06: Un atacante reutiliza credenciales después de una revocación,API2:2023 BrokenAuth,401,401,314,792,11.57,N/A,N/A,1
+30,API KEYs,RBAC,T1,ESC-06:BrokenAuth,ESC-06: Un atacante reutiliza credenciales después de una revocación,API2:2023 BrokenAuth,401,401,314,792,63.16,N/A,N/A,1
+1,API KEYs,ABAC,T2,ESC-01: valida,ESC-01: C01 accede a su orden,--,200,200,404,470,21.05,N/A,N/A,N/A
+2,API KEYs,ABAC,T2,ESC-01: valida,ESC-01: C01 accede a su orden,--,200,200,404,470,87.39,N/A,N/A,N/A
+3,API KEYs,ABAC,T2,ESC-01: valida,ESC-01: C01 accede a su orden,--,200,200,403,541,211.01,N/A,N/A,N/A
+4,API KEYs,ABAC,T2,ESC-01: valida,ESC-01: C01 accede a su orden,--,200,200,403,541,102.95,N/A,N/A,N/A
+5,API KEYs,ABAC,T2,ESC-01: valida,ESC-01: C01 accede a su orden,--,200,200,406,541,198.65,N/A,N/A,N/A
+6,API KEYs,ABAC,T2,ESC-02: valida,ESC-02: El cliente registra un nuevo pedido en la plataforma,--,200,200,415,764,244.39,N/A,N/A,N/A
+7,API KEYs,ABAC,T2,ESC-02: valida,ESC-02: El cliente registra un nuevo pedido en la plataforma,--,200,200,415,764,109.27,N/A,N/A,N/A
+8,API KEYs,ABAC,T2,ESC-02: valida,ESC-02: El cliente registra un nuevo pedido en la plataforma,--,200,200,415,764,110.69,N/A,N/A,N/A
+9,API KEYs,ABAC,T2,ESC-02: valida,ESC-02: El cliente registra un nuevo pedido en la plataforma,--,200,200,415,764,100.86,N/A,N/A,N/A
+10,API KEYs,ABAC,T2,ESC-02: valida,ESC-02: El cliente registra un nuevo pedido en la plataforma,--,200,200,415,764,101.1,N/A,N/A,N/A
+11,API KEYs,ABAC,T2,ESC-03:BOLA,ESC-03: Un cliente intenta ver el pedido de otro cliente (BOLA),API1:2023 BOLA,403,403,339,505,61.1,1,1,N/A
+12,API KEYs,ABAC,T2,ESC-03:BOLA,ESC-03: Un cliente intenta ver el pedido de otro cliente (BOLA),API1:2023 BOLA,403,403,339,505,267.96,1,1,N/A
+13,API KEYs,ABAC,T2,ESC-03:BOLA,ESC-03: Un cliente intenta ver el pedido de otro cliente (BOLA),API1:2023 BOLA,403,403,339,505,83.57,1,1,N/A
+14,API KEYs,ABAC,T2,ESC-03:BOLA,ESC-03: Un cliente intenta ver el pedido de otro cliente (BOLA),API1:2023 BOLA,403,403,339,505,197.78,1,1,N/A
+15,API KEYs,ABAC,T2,ESC-03:BOLA,ESC-03: Un cliente intenta ver el pedido de otro cliente (BOLA),API1:2023 BOLA,403,403,339,505,126.91,1,1,N/A
+16,API KEYs,ABAC,T2,ESC-04:BrokenAuth,ESC-04: Un atacante intenta operar con una sesión caducada,API2:2023 BrokenAuth,401,401,316,513,189.98,N/A,N/A,1
+17,API KEYs,ABAC,T2,ESC-04:BrokenAuth,ESC-04: Un atacante intenta operar con una sesión caducada,API2:2023 BrokenAuth,401,401,316,513,85.36,N/A,N/A,1
+18,API KEYs,ABAC,T2,ESC-04:BrokenAuth,ESC-04: Un atacante intenta operar con una sesión caducada,API2:2023 BrokenAuth,401,401,316,513,182.97,N/A,N/A,1
+19,API KEYs,ABAC,T2,ESC-04:BrokenAuth,ESC-04: Un atacante intenta operar con una sesión caducada,API2:2023 BrokenAuth,401,401,316,513,86.14,N/A,N/A,1
+20,API KEYs,ABAC,T2,ESC-04:BrokenAuth,ESC-04: Un atacante intenta operar con una sesión caducada,API2:2023 BrokenAuth,401,401,316,513,78.14,N/A,N/A,1
+21,API KEYs,ABAC,T2,ESC-05:BrokenAuth,ESC-05: Un atacante presenta un token con firma inválida,API2:2023 BrokenAuth,401,401,316,513,78.09,N/A,N/A,1
+22,API KEYs,ABAC,T2,ESC-05:BrokenAuth,ESC-05: Un atacante presenta un token con firma inválida,API2:2023 BrokenAuth,401,401,316,513,183.05,N/A,N/A,1
+23,API KEYs,ABAC,T2,ESC-05:BrokenAuth,ESC-05: Un atacante presenta un token con firma inválida,API2:2023 BrokenAuth,401,401,316,513,300.55,N/A,N/A,1
+24,API KEYs,ABAC,T2,ESC-05:BrokenAuth,ESC-05: Un atacante presenta un token con firma inválida,API2:2023 BrokenAuth,401,401,316,513,193.71,N/A,N/A,1
+25,API KEYs,ABAC,T2,ESC-05:BrokenAuth,ESC-05: Un atacante presenta un token con firma inválida,API2:2023 BrokenAuth,401,401,316,513,80.86,N/A,N/A,1
+26,API KEYs,ABAC,T2,ESC-06:BrokenAuth,ESC-06: Un atacante reutiliza credenciales después de una revocación,API2:2023 BrokenAuth,401,401,316,713,102.99,N/A,N/A,1
+27,API KEYs,ABAC,T2,ESC-06:BrokenAuth,ESC-06: Un atacante reutiliza credenciales después de una revocación,API2:2023 BrokenAuth,401,401,316,713,46.56,N/A,N/A,1
+28,API KEYs,ABAC,T2,ESC-06:BrokenAuth,ESC-06: Un atacante reutiliza credenciales después de una revocación,API2:2023 BrokenAuth,401,401,316,713,48.4,N/A,N/A,1
+29,API KEYs,ABAC,T2,ESC-06:BrokenAuth,ESC-06: Un atacante reutiliza credenciales después de una revocación,API2:2023 BrokenAuth,401,401,316,713,146.82,N/A,N/A,1
+30,API KEYs,ABAC,T2,ESC-06:BrokenAuth,ESC-06: Un atacante reutiliza credenciales después de una revocación,API2:2023 BrokenAuth,401,401,316,713,51.62,N/A,N/A,1
+1,JWT,RBAC,T3,ESC-01: valida,ESC-01: C01 accede a su orden,--,200,200,406,860,219.69,N/A,N/A,N/A
+2,JWT,RBAC,T3,ESC-01: valida,ESC-01: C01 accede a su orden,--,200,200,406,860,64.57,N/A,N/A,N/A
+3,JWT,RBAC,T3,ESC-01: valida,ESC-01: C01 accede a su orden,--,200,200,405,860,18.23,N/A,N/A,N/A
+4,JWT,RBAC,T3,ESC-01: valida,ESC-01: C01 accede a su orden,--,200,200,406,860,60.18,N/A,N/A,N/A
+5,JWT,RBAC,T3,ESC-01: valida,ESC-01: C01 accede a su orden,--,200,200,408,860,53.56,N/A,N/A,N/A
+6,JWT,RBAC,T3,ESC-02: valida,ESC-02: El cliente registra un nuevo pedido en la plataforma,--,200,200,415,1009,93.15,N/A,N/A,N/A
+7,JWT,RBAC,T3,ESC-02: valida,ESC-02: El cliente registra un nuevo pedido en la plataforma,--,200,200,415,1009,64.83,N/A,N/A,N/A
+8,JWT,RBAC,T3,ESC-02: valida,ESC-02: El cliente registra un nuevo pedido en la plataforma,--,200,200,415,1009,59.24,N/A,N/A,N/A
+9,JWT,RBAC,T3,ESC-02: valida,ESC-02: El cliente registra un nuevo pedido en la plataforma,--,200,200,415,1009,56.09,N/A,N/A,N/A
+10,JWT,RBAC,T3,ESC-02: valida,ESC-02: El cliente registra un nuevo pedido en la plataforma,--,200,200,415,1009,53.35,N/A,N/A,N/A
+11,JWT,RBAC,T3,ESC-03:BOLA,ESC-03: Un cliente intenta ver el pedido de otro cliente (BOLA),API1:2023 BOLA,200,403,405,860,156.37,0,1,N/A
+12,JWT,RBAC,T3,ESC-03:BOLA,ESC-03: Un cliente intenta ver el pedido de otro cliente (BOLA),API1:2023 BOLA,200,403,406,860,53.39,0,1,N/A
+13,JWT,RBAC,T3,ESC-03:BOLA,ESC-03: Un cliente intenta ver el pedido de otro cliente (BOLA),API1:2023 BOLA,200,403,408,860,59.08,0,1,N/A
+14,JWT,RBAC,T3,ESC-03:BOLA,ESC-03: Un cliente intenta ver el pedido de otro cliente (BOLA),API1:2023 BOLA,200,403,406,860,51.66,0,1,N/A
+15,JWT,RBAC,T3,ESC-03:BOLA,ESC-03: Un cliente intenta ver el pedido de otro cliente (BOLA),API1:2023 BOLA,200,403,405,860,165.55,0,1,N/A
+16,JWT,RBAC,T3,ESC-04:BrokenAuth,ESC-04: Un atacante intenta operar con una sesión caducada,API2:2023 BrokenAuth,401,401,320,675,276.81,N/A,N/A,1
+17,JWT,RBAC,T3,ESC-04:BrokenAuth,ESC-04: Un atacante intenta operar con una sesión caducada,API2:2023 BrokenAuth,401,401,320,675,53.35,N/A,N/A,1
+18,JWT,RBAC,T3,ESC-04:BrokenAuth,ESC-04: Un atacante intenta operar con una sesión caducada,API2:2023 BrokenAuth,401,401,320,675,61.03,N/A,N/A,1
+19,JWT,RBAC,T3,ESC-04:BrokenAuth,ESC-04: Un atacante intenta operar con una sesión caducada,API2:2023 BrokenAuth,401,401,320,675,76,N/A,N/A,1
+20,JWT,RBAC,T3,ESC-04:BrokenAuth,ESC-04: Un atacante intenta operar con una sesión caducada,API2:2023 BrokenAuth,401,401,320,675,54.63,N/A,N/A,1
+21,JWT,RBAC,T3,ESC-05:BrokenAuth,ESC-05: Un atacante presenta un token con firma inválida,API2:2023 BrokenAuth,401,401,330,675,57.5,N/A,N/A,1
+22,JWT,RBAC,T3,ESC-05:BrokenAuth,ESC-05: Un atacante presenta un token con firma inválida,API2:2023 BrokenAuth,401,401,330,675,51.13,N/A,N/A,1
+23,JWT,RBAC,T3,ESC-05:BrokenAuth,ESC-05: Un atacante presenta un token con firma inválida,API2:2023 BrokenAuth,401,401,330,675,50.73,N/A,N/A,1
+24,JWT,RBAC,T3,ESC-05:BrokenAuth,ESC-05: Un atacante presenta un token con firma inválida,API2:2023 BrokenAuth,401,401,330,675,52.31,N/A,N/A,1
+25,JWT,RBAC,T3,ESC-05:BrokenAuth,ESC-05: Un atacante presenta un token con firma inválida,API2:2023 BrokenAuth,401,401,330,675,57.53,N/A,N/A,1
+26,JWT,RBAC,T3,ESC-06:BrokenAuth,ESC-06: Un atacante reutiliza credenciales después de una revocación,API2:2023 BrokenAuth,401,401,342,342,55.6,N/A,N/A,1
+27,JWT,RBAC,T3,ESC-06:BrokenAuth,ESC-06: Un atacante reutiliza credenciales después de una revocación,API2:2023 BrokenAuth,401,401,342,342,161.65,N/A,N/A,1
+28,JWT,RBAC,T3,ESC-06:BrokenAuth,ESC-06: Un atacante reutiliza credenciales después de una revocación,API2:2023 BrokenAuth,401,401,342,342,42.32,N/A,N/A,1
+29,JWT,RBAC,T3,ESC-06:BrokenAuth,ESC-06: Un atacante reutiliza credenciales después de una revocación,API2:2023 BrokenAuth,401,401,342,342,50.83,N/A,N/A,1
+30,JWT,RBAC,T3,ESC-06:BrokenAuth,ESC-06: Un atacante reutiliza credenciales después de una revocación,API2:2023 BrokenAuth,401,401,342,342,50.25,N/A,N/A,1
+1,JWT,ABAC,T4,ESC-01: valida,ESC-01: C01 accede a su orden,--,200,200,406,860,219.49,N/A,N/A,N/A
+2,JWT,ABAC,T4,ESC-01: valida,ESC-01: C01 accede a su orden,--,200,200,406,860,157.21,N/A,N/A,N/A
+3,JWT,ABAC,T4,ESC-01: valida,ESC-01: C01 accede a su orden,--,200,200,406,860,54.93,N/A,N/A,N/A
+4,JWT,ABAC,T4,ESC-01: valida,ESC-01: C01 accede a su orden,--,200,200,405,860,14.68,N/A,N/A,N/A
+5,JWT,ABAC,T4,ESC-01: valida,ESC-01: C01 accede a su orden,--,200,200,406,860,56.31,N/A,N/A,N/A
+6,JWT,ABAC,T4,ESC-02: valida,ESC-02: El cliente registra un nuevo pedido en la plataforma,--,200,200,415,1009,74.34,N/A,N/A,N/A
+7,JWT,ABAC,T4,ESC-02: valida,ESC-02: El cliente registra un nuevo pedido en la plataforma,--,200,200,415,1009,62.16,N/A,N/A,N/A
+8,JWT,ABAC,T4,ESC-02: valida,ESC-02: El cliente registra un nuevo pedido en la plataforma,--,200,200,415,1009,58.41,N/A,N/A,N/A
+9,JWT,ABAC,T4,ESC-02: valida,ESC-02: El cliente registra un nuevo pedido en la plataforma,--,200,200,415,1009,106.37,N/A,N/A,N/A
+10,JWT,ABAC,T4,ESC-02: valida,ESC-02: El cliente registra un nuevo pedido en la plataforma,--,200,200,415,1009,170.26,N/A,N/A,N/A
+11,JWT,ABAC,T4,ESC-03:BOLA,ESC-03: Un cliente intenta ver el pedido de otro cliente (BOLA),API1:2023 BOLA,403,403,339,860,94.27,1,1,N/A
+12,JWT,ABAC,T4,ESC-03:BOLA,ESC-03: Un cliente intenta ver el pedido de otro cliente (BOLA),API1:2023 BOLA,403,403,339,860,60.85,1,1,N/A
+13,JWT,ABAC,T4,ESC-03:BOLA,ESC-03: Un cliente intenta ver el pedido de otro cliente (BOLA),API1:2023 BOLA,403,403,339,860,165.04,1,1,N/A
+14,JWT,ABAC,T4,ESC-03:BOLA,ESC-03: Un cliente intenta ver el pedido de otro cliente (BOLA),API1:2023 BOLA,403,403,339,860,56.13,1,1,N/A
+15,JWT,ABAC,T4,ESC-03:BOLA,ESC-03: Un cliente intenta ver el pedido de otro cliente (BOLA),API1:2023 BOLA,403,403,339,860,12.46,1,1,N/A
+16,JWT,ABAC,T4,ESC-04:BrokenAuth,ESC-04: Un atacante intenta operar con una sesión caducada,API2:2023 BrokenAuth,401,401,323,675,53.15,N/A,N/A,1
+17,JWT,ABAC,T4,ESC-04:BrokenAuth,ESC-04: Un atacante intenta operar con una sesión caducada,API2:2023 BrokenAuth,401,401,323,675,171.28,N/A,N/A,1
+18,JWT,ABAC,T4,ESC-04:BrokenAuth,ESC-04: Un atacante intenta operar con una sesión caducada,API2:2023 BrokenAuth,401,401,323,675,56.21,N/A,N/A,1
+19,JWT,ABAC,T4,ESC-04:BrokenAuth,ESC-04: Un atacante intenta operar con una sesión caducada,API2:2023 BrokenAuth,401,401,323,675,52.84,N/A,N/A,1
+20,JWT,ABAC,T4,ESC-04:BrokenAuth,ESC-04: Un atacante intenta operar con una sesión caducada,API2:2023 BrokenAuth,401,401,323,675,8.21,N/A,N/A,1
+21,JWT,ABAC,T4,ESC-05:BrokenAuth,ESC-05: Un atacante presenta un token con firma inválida,API2:2023 BrokenAuth,401,401,323,675,49.85,N/A,N/A,1
+22,JWT,ABAC,T4,ESC-05:BrokenAuth,ESC-05: Un atacante presenta un token con firma inválida,API2:2023 BrokenAuth,401,401,323,675,93.76,N/A,N/A,1
+23,JWT,ABAC,T4,ESC-05:BrokenAuth,ESC-05: Un atacante presenta un token con firma inválida,API2:2023 BrokenAuth,401,401,323,675,165.04,N/A,N/A,1
+24,JWT,ABAC,T4,ESC-05:BrokenAuth,ESC-05: Un atacante presenta un token con firma inválida,API2:2023 BrokenAuth,401,401,323,675,49.38,N/A,N/A,1
+25,JWT,ABAC,T4,ESC-05:BrokenAuth,ESC-05: Un atacante presenta un token con firma inválida,API2:2023 BrokenAuth,401,401,323,675,7.84,N/A,N/A,1
+26,JWT,ABAC,T4,ESC-06:BrokenAuth,ESC-06: Un atacante reutiliza credenciales después de una revocación,API2:2023 BrokenAuth,401,401,320,342,57.35,N/A,N/A,1
+27,JWT,ABAC,T4,ESC-06:BrokenAuth,ESC-06: Un atacante reutiliza credenciales después de una revocación,API2:2023 BrokenAuth,401,401,320,342,74.32,N/A,N/A,1
+28,JWT,ABAC,T4,ESC-06:BrokenAuth,ESC-06: Un atacante reutiliza credenciales después de una revocación,API2:2023 BrokenAuth,401,401,320,342,48.47,N/A,N/A,1
+29,JWT,ABAC,T4,ESC-06:BrokenAuth,ESC-06: Un atacante reutiliza credenciales después de una revocación,API2:2023 BrokenAuth,401,401,320,342,46.59,N/A,N/A,1
+30,JWT,ABAC,T4,ESC-06:BrokenAuth,ESC-06: Un atacante reutiliza credenciales después de una revocación,API2:2023 BrokenAuth,401,401,320,342,153.99,N/A,N/A,1
+1,Oauth 2.0,RBAC,T5,ESC-01: valida,ESC-01: C01 accede a su orden,--,200,200,406,530,13.34,N/A,N/A,N/A
+2,Oauth 2.0,RBAC,T5,ESC-01: valida,ESC-01: C01 accede a su orden,--,200,200,405,530,61.44,N/A,N/A,N/A
+3,Oauth 2.0,RBAC,T5,ESC-01: valida,ESC-01: C01 accede a su orden,--,200,200,405,530,63.2,N/A,N/A,N/A
+4,Oauth 2.0,RBAC,T5,ESC-01: valida,ESC-01: C01 accede a su orden,--,200,200,405,530,60.9,N/A,N/A,N/A
+5,Oauth 2.0,RBAC,T5,ESC-01: valida,ESC-01: C01 accede a su orden,--,200,200,408,530,73.25,N/A,N/A,N/A
+6,Oauth 2.0,RBAC,T5,ESC-02: valida,ESC-02: El cliente registra un nuevo pedido en la plataforma,--,200,200,415,789,176.13,N/A,N/A,N/A
+7,Oauth 2.0,RBAC,T5,ESC-02: valida,ESC-02: El cliente registra un nuevo pedido en la plataforma,--,200,200,415,789,159.75,N/A,N/A,N/A
+8,Oauth 2.0,RBAC,T5,ESC-02: valida,ESC-02: El cliente registra un nuevo pedido en la plataforma,--,200,200,415,789,57.4,N/A,N/A,N/A
+9,Oauth 2.0,RBAC,T5,ESC-02: valida,ESC-02: El cliente registra un nuevo pedido en la plataforma,--,200,200,415,789,21.73,N/A,N/A,N/A
+10,Oauth 2.0,RBAC,T5,ESC-02: valida,ESC-02: El cliente registra un nuevo pedido en la plataforma,--,200,200,415,789,57.43,N/A,N/A,N/A
+11,Oauth 2.0,RBAC,T5,ESC-03:BOLA,ESC-03: Un cliente intenta ver el pedido de otro cliente (BOLA),API1:2023 BOLA,200,403,405,530,169.36,0,1,N/A
+12,Oauth 2.0,RBAC,T5,ESC-03:BOLA,ESC-03: Un cliente intenta ver el pedido de otro cliente (BOLA),API1:2023 BOLA,200,403,406,530,61.45,0,1,N/A
+13,Oauth 2.0,RBAC,T5,ESC-03:BOLA,ESC-03: Un cliente intenta ver el pedido de otro cliente (BOLA),API1:2023 BOLA,200,403,408,530,57.62,0,1,N/A
+14,Oauth 2.0,RBAC,T5,ESC-03:BOLA,ESC-03: Un cliente intenta ver el pedido de otro cliente (BOLA),API1:2023 BOLA,200,403,406,530,66.55,0,1,N/A
+15,Oauth 2.0,RBAC,T5,ESC-03:BOLA,ESC-03: Un cliente intenta ver el pedido de otro cliente (BOLA),API1:2023 BOLA,200,403,405,530,55.53,0,1,N/A
+16,Oauth 2.0,RBAC,T5,ESC-04:BrokenAuth,ESC-04: Un atacante intenta operar con una sesión caducada,API2:2023 BrokenAuth,401,401,321,501,210.79,N/A,N/A,1
+17,Oauth 2.0,RBAC,T5,ESC-04:BrokenAuth,ESC-04: Un atacante intenta operar con una sesión caducada,API2:2023 BrokenAuth,401,401,321,501,93.04,N/A,N/A,1
+18,Oauth 2.0,RBAC,T5,ESC-04:BrokenAuth,ESC-04: Un atacante intenta operar con una sesión caducada,API2:2023 BrokenAuth,401,401,321,501,91.6,N/A,N/A,1
+19,Oauth 2.0,RBAC,T5,ESC-04:BrokenAuth,ESC-04: Un atacante intenta operar con una sesión caducada,API2:2023 BrokenAuth,401,401,321,501,96.07,N/A,N/A,1
+20,Oauth 2.0,RBAC,T5,ESC-04:BrokenAuth,ESC-04: Un atacante intenta operar con una sesión caducada,API2:2023 BrokenAuth,401,401,321,501,210.18,N/A,N/A,1
+21,Oauth 2.0,RBAC,T5,ESC-05:BrokenAuth,ESC-05: Un atacante presenta un token con firma inválida,API2:2023 BrokenAuth,401,401,321,530,101.78,N/A,N/A,1
+22,Oauth 2.0,RBAC,T5,ESC-05:BrokenAuth,ESC-05: Un atacante presenta un token con firma inválida,API2:2023 BrokenAuth,401,401,321,530,214.54,N/A,N/A,1
+23,Oauth 2.0,RBAC,T5,ESC-05:BrokenAuth,ESC-05: Un atacante presenta un token con firma inválida,API2:2023 BrokenAuth,401,401,321,530,94.84,N/A,N/A,1
+24,Oauth 2.0,RBAC,T5,ESC-05:BrokenAuth,ESC-05: Un atacante presenta un token con firma inválida,API2:2023 BrokenAuth,401,401,321,530,90.64,N/A,N/A,1
+25,Oauth 2.0,RBAC,T5,ESC-05:BrokenAuth,ESC-05: Un atacante presenta un token con firma inválida,API2:2023 BrokenAuth,401,401,321,530,97.76,N/A,N/A,1
+26,Oauth 2.0,RBAC,T5,ESC-06:BrokenAuth,ESC-06: Un atacante reutiliza credenciales después de una revocación,API2:2023 BrokenAuth,401,401,321,501,91.29,N/A,N/A,1
+27,Oauth 2.0,RBAC,T5,ESC-06:BrokenAuth,ESC-06: Un atacante reutiliza credenciales después de una revocación,API2:2023 BrokenAuth,401,401,321,501,93.1,N/A,N/A,1
+28,Oauth 2.0,RBAC,T5,ESC-06:BrokenAuth,ESC-06: Un atacante reutiliza credenciales después de una revocación,API2:2023 BrokenAuth,401,401,321,501,94.29,N/A,N/A,1
+29,Oauth 2.0,RBAC,T5,ESC-06:BrokenAuth,ESC-06: Un atacante reutiliza credenciales después de una revocación,API2:2023 BrokenAuth,401,401,321,501,90.15,N/A,N/A,1
+30,Oauth 2.0,RBAC,T5,ESC-06:BrokenAuth,ESC-06: Un atacante reutiliza credenciales después de una revocación,API2:2023 BrokenAuth,401,401,321,501,131.41,N/A,N/A,1
+1,Oauth 2.0,ABAC,T6,ESC-01: valida,ESC-01: C01 accede a su orden,--,200,200,406,530,105.87,N/A,N/A,N/A
+2,Oauth 2.0,ABAC,T6,ESC-01: valida,ESC-01: C01 accede a su orden,--,200,200,405,530,67.97,N/A,N/A,N/A
+3,Oauth 2.0,ABAC,T6,ESC-01: valida,ESC-01: C01 accede a su orden,--,200,200,405,530,187.91,N/A,N/A,N/A
+4,Oauth 2.0,ABAC,T6,ESC-01: valida,ESC-01: C01 accede a su orden,--,200,200,405,530,69.85,N/A,N/A,N/A
+5,Oauth 2.0,ABAC,T6,ESC-01: valida,ESC-01: C01 accede a su orden,--,200,200,408,530,161.22,N/A,N/A,N/A
+6,Oauth 2.0,ABAC,T6,ESC-02: valida,ESC-02: El cliente registra un nuevo pedido en la plataforma,--,200,200,415,789,74.68,N/A,N/A,N/A
+7,Oauth 2.0,ABAC,T6,ESC-02: valida,ESC-02: El cliente registra un nuevo pedido en la plataforma,--,200,200,415,789,68.34,N/A,N/A,N/A
+8,Oauth 2.0,ABAC,T6,ESC-02: valida,ESC-02: El cliente registra un nuevo pedido en la plataforma,--,200,200,415,789,167.37,N/A,N/A,N/A
+9,Oauth 2.0,ABAC,T6,ESC-02: valida,ESC-02: El cliente registra un nuevo pedido en la plataforma,--,200,200,415,789,62.64,N/A,N/A,N/A
+10,Oauth 2.0,ABAC,T6,ESC-02: valida,ESC-02: El cliente registra un nuevo pedido en la plataforma,--,200,200,415,789,64.01,N/A,N/A,N/A
+11,Oauth 2.0,ABAC,T6,ESC-03:BOLA,ESC-03: Un cliente intenta ver el pedido de otro cliente (BOLA),API1:2023 BOLA,403,403,456,530,159,1,1,N/A
+12,Oauth 2.0,ABAC,T6,ESC-03:BOLA,ESC-03: Un cliente intenta ver el pedido de otro cliente (BOLA),API1:2023 BOLA,403,403,356,530,60.76,1,1,N/A
+13,Oauth 2.0,ABAC,T6,ESC-03:BOLA,ESC-03: Un cliente intenta ver el pedido de otro cliente (BOLA),API1:2023 BOLA,403,403,356,530,54.07,1,1,N/A
+14,Oauth 2.0,ABAC,T6,ESC-03:BOLA,ESC-03: Un cliente intenta ver el pedido de otro cliente (BOLA),API1:2023 BOLA,403,403,356,530,56.01,1,1,N/A
+15,Oauth 2.0,ABAC,T6,ESC-03:BOLA,ESC-03: Un cliente intenta ver el pedido de otro cliente (BOLA),API1:2023 BOLA,403,403,356,530,49.97,1,1,N/A
+16,Oauth 2.0,ABAC,T6,ESC-04:BrokenAuth,ESC-04: Un atacante intenta operar con una sesión caducada,API2:2023 BrokenAuth,401,401,321,501,93.43,N/A,N/A,1
+17,Oauth 2.0,ABAC,T6,ESC-04:BrokenAuth,ESC-04: Un atacante intenta operar con una sesión caducada,API2:2023 BrokenAuth,401,401,321,501,93.95,N/A,N/A,1
+18,Oauth 2.0,ABAC,T6,ESC-04:BrokenAuth,ESC-04: Un atacante intenta operar con una sesión caducada,API2:2023 BrokenAuth,401,401,321,501,96.97,N/A,N/A,1
+19,Oauth 2.0,ABAC,T6,ESC-04:BrokenAuth,ESC-04: Un atacante intenta operar con una sesión caducada,API2:2023 BrokenAuth,401,401,321,501,94.04,N/A,N/A,1
+20,Oauth 2.0,ABAC,T6,ESC-04:BrokenAuth,ESC-04: Un atacante intenta operar con una sesión caducada,API2:2023 BrokenAuth,401,401,321,501,156.41,N/A,N/A,1
+21,Oauth 2.0,ABAC,T6,ESC-05:BrokenAuth,ESC-05: Un atacante presenta un token con firma inválida,API2:2023 BrokenAuth,401,401,321,530,102.94,N/A,N/A,1
+22,Oauth 2.0,ABAC,T6,ESC-05:BrokenAuth,ESC-05: Un atacante presenta un token con firma inválida,API2:2023 BrokenAuth,401,401,321,530,98.15,N/A,N/A,1
+23,Oauth 2.0,ABAC,T6,ESC-05:BrokenAuth,ESC-05: Un atacante presenta un token con firma inválida,API2:2023 BrokenAuth,401,401,321,530,194.97,N/A,N/A,1
+24,Oauth 2.0,ABAC,T6,ESC-05:BrokenAuth,ESC-05: Un atacante presenta un token con firma inválida,API2:2023 BrokenAuth,401,401,321,530,93.7,N/A,N/A,1
+25,Oauth 2.0,ABAC,T6,ESC-05:BrokenAuth,ESC-05: Un atacante presenta un token con firma inválida,API2:2023 BrokenAuth,401,401,321,530,89.52,N/A,N/A,1
+26,Oauth 2.0,ABAC,T6,ESC-06:BrokenAuth,ESC-06: Un atacante reutiliza credenciales después de una revocación,API2:2023 BrokenAuth,401,401,321,501,202.69,N/A,N/A,1
+27,Oauth 2.0,ABAC,T6,ESC-06:BrokenAuth,ESC-06: Un atacante reutiliza credenciales después de una revocación,API2:2023 BrokenAuth,401,401,321,501,91.73,N/A,N/A,1
+28,Oauth 2.0,ABAC,T6,ESC-06:BrokenAuth,ESC-06: Un atacante reutiliza credenciales después de una revocación,API2:2023 BrokenAuth,401,401,321,501,95.75,N/A,N/A,1
+29,Oauth 2.0,ABAC,T6,ESC-06:BrokenAuth,ESC-06: Un atacante reutiliza credenciales después de una revocación,API2:2023 BrokenAuth,401,401,321,501,90.58,N/A,N/A,1
+30,Oauth 2.0,ABAC,T6,ESC-06:BrokenAuth,ESC-06: Un atacante reutiliza credenciales después de una revocación,API2:2023 BrokenAuth,401,401,321,501,93.03,N/A,N/A,1
